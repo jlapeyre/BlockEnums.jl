@@ -14,7 +14,7 @@ end
 end
 
 @testset "aqua piracy" begin
-    Aqua.test_piracy(BlockEnums)
+    Aqua.test_piracies(BlockEnums)
 end
 
 @testset "aqua project extras" begin
@@ -27,8 +27,4 @@ end
 
 @testset "aqua deps compat" begin
     Aqua.test_deps_compat(BlockEnums)
-end
-
-@testset "aqua project toml formatting" begin
-    Aqua.test_project_toml_formatting(BlockEnums)
 end
